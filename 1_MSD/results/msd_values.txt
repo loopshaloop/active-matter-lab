@@ -1,0 +1,4 @@
+frames used: 3705
+alpha short (0.1-1.0 s): 1.77
+alpha long (5.0-18.5 s): 1.03
+crossover time: 1.66 s

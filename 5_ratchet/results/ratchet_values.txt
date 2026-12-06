@@ -1,0 +1,4 @@
+experiment | gear | total rotation [deg] | rate [deg/s] | rate [rad/s] | frames used
+one gear | B | +2984 +- 1.1 | +24.8 +- 0.01 | +0.43 +- 0.0002 | 3568 of 3616 (D = 102 px, T = 120.5 s)
+two gears | A | -3362 +- 1.0 | -27.9 +- 0.01 | -0.49 +- 0.0001 | 3610 of 3615 (D = 114 px, T = 120.5 s)
+two gears | B | +1465 +- 1.1 | +12.2 +- 0.01 | +0.21 +- 0.0002 | 3571 of 3615 (D = 101 px, T = 120.5 s)
