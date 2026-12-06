@@ -6,7 +6,7 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "tracking"))
-from red_stickers import find_red_stickers
+from red_stickers_exp3_4 import find_red_stickers
 
 VIDEOS = os.path.join(HERE, "..", "..", "videos")
 RAW = os.path.join(HERE, "..", "raw_data")
