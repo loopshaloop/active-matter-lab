@@ -1,4 +1,4 @@
-# Hexbugs as Active Particles: From Single to Collective Motion
+# Hexbugs as Active Particles: From Single-Particle to Collective Motion
 
 Ohad Cohen, Abigail Sommer, Sara P. Gandelman — Department of Physics and Astronomy, Tel Aviv University.
 
